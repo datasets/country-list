@@ -32,6 +32,8 @@ jobs:
           source venv/bin/activate
           python scripts/validate.py
 
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit and push changes
         run: |
           git config --global user.email "actions@users.noreply.github.com"

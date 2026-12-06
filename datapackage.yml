@@ -54,3 +54,7 @@ has_solutions:
   - global-country-region-reference-data
   - logistics
   - worldwide-postal-code-database
+upkeep:
+  mode: living
+  refresh: annual
+  workflow: .github/workflows/actions.yml

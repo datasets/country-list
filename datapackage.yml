@@ -1,8 +1,9 @@
 name: country-list
-title: List of all countries with their 2-digit codes (ISO 3166-1)
+title: List of all countries with their two-letter codes (ISO 3166-1)
 description: >-
-  ISO 3166-1 alpha-2 English country names and code elements, in alphabetical
-  order of the name. Rebuilt from the ISO 3166-1 data in the pycountry package.
+  249 countries and territories have a two-letter ISO code, from AF for
+  Afghanistan to ZW for Zimbabwe. English names and codes in one file, rebuilt
+  from the ISO 3166-1 data in the pycountry package.
 
 sources:
   - name: pycountry

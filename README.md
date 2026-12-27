@@ -17,6 +17,7 @@ Column definitions and types are in `datapackage.yml`.
 
 ### Known limitations
 
+* This is ISO's list, not a list of independent states. It includes territories such as Greenland, Puerto Rico and Hong Kong, and leaves out Kosovo, which has no ISO code.
 * "NA" is a code, not a missing value. The code for Namibia is the two letters `NA`. Many tools read the text `NA` as "missing" by default. For example, `pd.read_csv("data.csv")` returns an empty value (`NaN`) for Namibia. To keep it, read the file with `keep_default_na=False`:
 
   ```python

@@ -2,7 +2,7 @@
 
 # ISO 3166-1 Country List
 
-English country names and their ISO 3166-1 alpha-2 code elements, in one CSV file. The list is rebuilt from the ISO 3166-1 data in the [pycountry][pycountry] package.
+Antarctica has its own two-letter country code, AQ, but Kosovo has none. All 249 country names and codes on the ISO 3166-1 list, from AF for Afghanistan to ZW for Zimbabwe, in one CSV file. The list is rebuilt from the ISO 3166-1 data in the [pycountry][pycountry] package.
 
 Column definitions and types are in `datapackage.yml`.
 

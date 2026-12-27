@@ -50,6 +50,126 @@ resources:
       primaryKey:
         - Code
 
+views:
+- name: code-grid
+  title: The world uses 249 of the 676 possible two-letter codes, and M is nearly full
+  description: 'Every two-letter combination, first letter down the side, second letter along the top; orange ones belong to a country or territory. Only three M codes are unused: MB, MI and MJ. No code starts with X.'
+  resources:
+  - data
+  specType: vega-lite
+  spec:
+    $schema: https://vega.github.io/schema/vega-lite/v5.json
+    width: container
+    height: 480
+    transform:
+    - calculate: substring(datum.Code, 0, 1)
+      as: first
+    - calculate: substring(datum.Code, 1, 2)
+      as: second
+    encoding:
+      x:
+        field: second
+        type: nominal
+        scale:
+          domain:
+          - A
+          - B
+          - C
+          - D
+          - E
+          - F
+          - G
+          - H
+          - I
+          - J
+          - K
+          - L
+          - M
+          - 'N'
+          - O
+          - P
+          - Q
+          - R
+          - S
+          - T
+          - U
+          - V
+          - W
+          - X
+          - 'Y'
+          - Z
+          paddingInner: 0.08
+        axis:
+          orient: top
+          title: Second letter
+          labelAngle: 0
+          labelOverlap: false
+          domain: false
+          ticks: false
+          labelPadding: 4
+      y:
+        field: first
+        type: nominal
+        scale:
+          domain:
+          - A
+          - B
+          - C
+          - D
+          - E
+          - F
+          - G
+          - H
+          - I
+          - J
+          - K
+          - L
+          - M
+          - 'N'
+          - O
+          - P
+          - Q
+          - R
+          - S
+          - T
+          - U
+          - V
+          - W
+          - X
+          - 'Y'
+          - Z
+          paddingInner: 0.08
+        axis:
+          title: First letter
+          labelOverlap: false
+          domain: false
+          ticks: false
+          labelPadding: 4
+    layer:
+    - mark:
+        type: rect
+        color: '#f58518'
+      encoding:
+        tooltip:
+        - field: Name
+          type: nominal
+          title: Country or territory
+        - field: Code
+          type: nominal
+          title: Code
+    - mark:
+        type: text
+        color: '#111827'
+        fontSize:
+          expr: 'width > 520 ? 11 : 0'
+      encoding:
+        text:
+          field: Code
+          type: nominal
+    view:
+      fill: '#f3f4f6'
+      stroke: null
+
 collection: logistics-data
 has_extended_version: true
 has_solutions:

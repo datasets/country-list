@@ -1,10 +1,6 @@
 name: country-list
-title: List of all countries with their two-letter codes (ISO 3166-1)
-description: >-
-  Antarctica has its own two-letter country code, AQ, but Kosovo has none. All
-  249 country names and codes on the ISO list, from AF for Afghanistan to ZW
-  for Zimbabwe, in one file, rebuilt
-  from the ISO 3166-1 data in the pycountry package.
+title: "2-letter country codes and English short names (ISO 3166-1)"
+description: "ISO two-letter country codes and English short names for all 249 countries and territories on the ISO list: US is the United States, GB the United Kingdom, DE Germany. From AF for Afghanistan to ZW for Zimbabwe, in one CSV file. Antarctica has a code, AQ, but Kosovo has none."
 
 sources:
   - name: pycountry

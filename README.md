@@ -2,9 +2,24 @@
 
 # ISO 3166-1 Country List
 
-Antarctica has its own two-letter country code, AQ, but Kosovo has none. All 249 country names and codes on the ISO 3166-1 list, from AF for Afghanistan to ZW for Zimbabwe, in one CSV file. The list is rebuilt from the ISO 3166-1 data in the [pycountry][pycountry] package.
+The two-letter country codes (ISO 3166-1 alpha-2) for all 249 countries and territories on the ISO list, with their English short names, in one CSV file: US is the United States, GB the United Kingdom, DE Germany. Antarctica has its own code, AQ, but Kosovo has none. The list is rebuilt from the ISO 3166-1 data in the [pycountry][pycountry] package. For three-letter and numeric codes, dialling codes and currencies, see [country codes](https://datahub.io/core/country-codes).
 
 Column definitions and types are in `datapackage.yml`.
+
+## Common two-letter country codes
+
+| Country | Code | Country | Code |
+|---|---|---|---|
+| Australia | AU | Italy | IT |
+| Brazil | BR | Japan | JP |
+| Canada | CA | Mexico | MX |
+| China | CN | Netherlands | NL |
+| France | FR | South Africa | ZA |
+| Germany | DE | South Korea | KR |
+| India | IN | Spain | ES |
+| Ireland | IE | Switzerland | CH |
+| United Arab Emirates | AE | United Kingdom | GB |
+| Ukraine | UA | United States | US |
 
 ## Data
 
